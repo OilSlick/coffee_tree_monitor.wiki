@@ -6,18 +6,18 @@ There is minimal error logging configured in the sensor already. One of the file
 * "BMP180 Sensor Error: Failure to initialize" if BMP180 failed to initialize
 * "TSL2561 Sensor Error: lux above sensor max threshold" if TSL2561 sensor exceeds its max threshold
 
-Note; I've found that the current code doesn't accurately detect a failure to initialize the TSL2561, even if the sensor is not physically connected to the circuit.
+**Note:** I've found that the current code doesn't consistently detect a failure to initialize the TSL2561, even if the sensor is not physically connected to the circuit.
 
 ### Error Logging To Serial ###
 
 When the Feather is connected serially to a laptop, the following errors can be sent to the console:
 
-* "No BMP085 detected ... Check your wiring or I2C ADDR!" if BMP180 failed to initialize
-* "BMP180 sensor error" if the unit is unable to read data from the sensor (pressure or temp)
+* "No BMP180 detected ... Check your wiring or I2C ADDR!" if BMP180 failed to initialize
+* "BMP180 sensor error" if the unit is unable to read data from the sensor (currently only pressure data)
 * "No TSL2561 detected ... Check your wiring or I2C ADDR!" if TSL2561 failed to initialize (see note above)
 * "SD card initialization failed!" if the SD card adapter failed to initialize
 * "Error opening data log file" if the main data log file fails to open (it will create it gracefully if it doesn't exist, so this error may indicate corruption, a full SD card, etc)
-* "Error opening error log file" if the error log file fails to open (it will create it gracefully if it doesn't exist, so this error may indicate corruption, a full SD card, etc)
+* "Error opening error log file" if the error log file fails to open (it will create the file gracefully if it doesn't exist, so this error may indicate data corruption, a full SD card, etc)
 * "Could not connect to WiFi" if the connection to WiFi fails
 
 ## Error Handling ##
@@ -25,6 +25,7 @@ When the Feather is connected serially to a laptop, the following errors can be 
 To prevent a permanent hang, the following error conditions are aknowledged (logged) and then avoided. These conditions are volatile — if the unit is reset it will return to default operation for at least one loop. 
 
 * If the BMP180 fails, it will not be polled in the future
+* If the TSL2561 fails, it will not be polled in the future (see note above)
 * If the initial connection to Adafruit IO fails, attempts won't be made to write data online
 
 The following conditions aren't necessarily errors but are deviations that should be documented:

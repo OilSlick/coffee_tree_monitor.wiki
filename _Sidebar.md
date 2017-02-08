@@ -1,2 +1,2 @@
-** Project Information **
+**Project Information**
 

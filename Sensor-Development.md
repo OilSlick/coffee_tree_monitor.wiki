@@ -6,7 +6,7 @@ In order to get started with *something* I chose Adafruit's Feather series board
 
 I hope to ultimately use a [Feather Fona](https://learn.adafruit.com/adafruit-feather-32u4-fona?view=all) so that each sensor can upload data to the Internet independently. Unfortunately, Adafruit's 3G version isn't ready for mainstream use and 2G is quickly being phased out of cellular networks. Here in Singapore, 2G cards are no longer available and the network itself will be turned off on April 1st. So my best option right now to test most things is the [Adafruit Feather Huzza](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266?view=all). 
 
-Using this board allows me to attach some sensors and connect to the Internet. I currently have the prototype connected and uploading three data sets to [Adafruit's IO page](https://io.adafruit.com/mcwresearch/feeds/test-coffee-tree-monitor.lux), which graphs the data (you'll need to create a free Adafruit IO account to view the data).
+Using this board allows me to attach some sensors and connect the unit to the Internet. I currently have the prototype connected and uploading three data sets to [Adafruit's IO page](https://io.adafruit.com/mcwresearch/feeds/test-coffee-tree-monitor.lux), which graphs the data (you'll need to create a free Adafruit IO account to view the data).
 
 ![Lux Graph at Adafruit IO ](https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/IO_-_Feed__Lux.png)
 

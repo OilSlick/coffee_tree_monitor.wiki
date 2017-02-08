@@ -31,5 +31,6 @@ In addition to testing data logging and recording, I am also running a battery t
 * Battery life still being measured (it's only been ~16 hours)
 * Will verify SD logs are being written once the battery has died
 * The TSL2561's peak reading is 17,000 Lux and that threshold is exceeded in full sun (a reading of 65,536 is an error message indicating a saturated sensor)
+* With full exposure to the sun, the unit heats up significantly (51°C). Will need to test with differnt enclosure.
 
 ![max lux reached](https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/lux-max.png)

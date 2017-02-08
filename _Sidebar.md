@@ -1,2 +1,3 @@
 **Project Information**
-[Sensor Development](https://github.com/OilSlick/coffee_tree_monitor/wiki/Sensor-Development)
+
+* [Sensor Development](https://github.com/OilSlick/coffee_tree_monitor/wiki/Sensor-Development)

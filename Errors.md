@@ -1,4 +1,4 @@
-## Error Logging To File ## 
+## Error Logging To File ##
 
 There is minimal error logging configured in the sensor already. One of the files saved to the SD card is `error.txt`. The following errors will be recorded to that file:
 

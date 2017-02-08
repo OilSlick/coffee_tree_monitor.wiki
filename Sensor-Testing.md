@@ -6,7 +6,7 @@ Testing the unit will be in phases. Currently I don't have all of the sensors av
 
 * Light in Lux
 * Barometric pressure in hPa (1 hPa = 1 mbar)
-* Temperature in centigrade
+* Internal temperature of unit, in centigrade
 
 All data is recorded every sixty seconds to both micro SD card and to Adafruit IO. To view the online graphs linked below, you will need a free Adafruit IO account.
 
@@ -31,6 +31,7 @@ In addition to testing data logging and recording, I am also running a battery t
 * Battery life still being measured (it's only been ~16 hours)
 * Will verify SD logs are being written once the battery has died
 * The TSL2561's peak reading is 17,000 Lux and that threshold is exceeded in full sun (a reading of 65,536 is an error message indicating a saturated sensor)
+ * The sensor is currently configured for "autorange" for gain and 402ms for integration time.
 * With full exposure to the sun, the unit heats up significantly (51°C). Will need to test with differnt enclosure.
 
 ![max lux reached](https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/lux-max.png)

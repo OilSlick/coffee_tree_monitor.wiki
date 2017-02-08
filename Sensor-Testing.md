@@ -18,4 +18,7 @@ In addition to testing data logging and recording, I am also running a battery t
 
 ### Test Results ###
 
-**February 8, 2017** None yet. 
+**February 8, 2017** 
+
+* Data from all three metrics is successfully being written and graphed online.
+* Battery life still being measured (it's only been ~16 hours)

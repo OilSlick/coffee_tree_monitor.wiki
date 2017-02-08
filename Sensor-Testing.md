@@ -1,0 +1,21 @@
+Testing the unit will be in phases. Currently I don't have all of the sensors available to test so I'm working with what I have, which can be considered the base sensor group that all units will include. 
+
+## Phase 1 Testing ##
+
+**February 8, 2017** The current unit includes sensors to collect the following data:
+
+* Light in Lux
+* Barometric pressure in hPa (1 hPa = 1 mbar)
+* Temperature in centigrade
+
+All data is recorded every sixty seconds to both micro SD card and to Adafruit IO. To view the online graphs linked below, you will need a free Adafruit IO account.
+
+* [Lux Graph](https://io.adafruit.com/mcwresearch/feeds/test-coffee-tree-monitor.lux)
+* [Temp Graph](https://io.adafruit.com/mcwresearch/feeds/test-coffee-tree-monitor.temp)
+* [Pressure Graph](https://io.adafruit.com/mcwresearch/feeds/test-coffee-tree-monitor.pressure)
+
+In addition to testing data logging and recording, I am also running a battery test to see how long the battery lasts on a full charge in the unit's current configuration. 
+
+### Test Results ###
+
+**February 8, 2017** None yet. 

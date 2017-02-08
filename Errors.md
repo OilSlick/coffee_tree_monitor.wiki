@@ -8,7 +8,7 @@ There is minimal error logging configured in the sensor already. One of the file
 
 Note; I've found that the current code doesn't accurately detect a failure to initialize the TSL2561, even if the sensor is not physically connected to the circuit.
 
-### Error Logging To Serial ##
+### Error Logging To Serial ###
 
 When the Feather is connected serially to a laptop, the following errors can be sent to the console:
 

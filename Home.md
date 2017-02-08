@@ -2,7 +2,9 @@ The main purpose of the project is to observe the physiological differences betw
 
 My early intent is simply to get a couple of sensors built and deployed so that I can start figuring out how to manage the sensors while gathering useful data. 
 
-I don't have much of a specific hypothesis that I'm working towards as yet, except to *be curious*. Conventional wisdom as well as official studies of shaded VS unshaded coffee tend to indicate that shading decreases yield due to less available photosynthate compared to unshaded trees and also increased retention soil moisture due to reduced evaporation from the soil. I hope that with these sensors, data will help tell the story. 
+I don't have much of a specific hypothesis that I'm working towards as yet, except simply to *be curious*. Conventional wisdom as well as official studies of shaded VS unshaded coffee tend to indicate that shading decreases yield due to less available photosynthate compared to unshaded trees and also an increased retention of soil moisture due to reduced evaporation from the soil. I hope that with these sensors, data will help tell the story. 
+
+Lastly, I acknowledge that I am not a scientist and this project will not be conducted following strict, scientific standards. However, my goal is to do my best to gather clean and useful data. 
 
 ## Project Goals ##
 

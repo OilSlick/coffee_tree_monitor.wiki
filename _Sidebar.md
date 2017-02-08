@@ -7,4 +7,4 @@
 
 **Sensor Documentation**
 
-* [Errors](https://github.com/OilSlick/coffee_tree_monitor/wiki/Sensor-Development/Errors)
+* [Errors](https://github.com/OilSlick/coffee_tree_monitor/wiki/Errors)

@@ -16,6 +16,13 @@ All data is recorded every sixty seconds to both micro SD card and to Adafruit I
 
 In addition to testing data logging and recording, I am also running a battery test to see how long the battery lasts on a full charge in the unit's current configuration. 
 
+### Test Goals ###
+
+1. Does it log locally?
+2. Does it log online?
+3. Is the data within acceptible limits (i.e. appropriate and useful)?
+4. How long does the battery last?
+
 ### Test Results ###
 
 **February 8, 2017** 

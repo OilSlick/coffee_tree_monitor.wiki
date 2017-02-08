@@ -1,13 +1,22 @@
+To have a sensor connected to the Internet is one of the larger hurdles of this project. I am currently exploring an Arduino-compatible board from Adafruit that has a built-in cell phone module that will allow me to connect to the Internet over the aging 2G network. This 2G limitation is significant, as I can't find any 2G SIM cards in Singapore (Singapore is turning off all 2G service on April 1st). 
 
-The goal of the project is to observe the differences between shaded and unshaded coffee trees. Having never done anything like this before, I fully expect to find things I should be monitoring and aren't and things I am monitoring that I don't need. 
+## Current Prototype ##
 
-My overarching goals for the sensor itself are:
+In order to get started with *something* I chose Adafruit's Feather series boards. I'd like to stick to a 3V system to minimize power usage, given that the sensors will be deployed in the field and running on solar power.
 
-* Be powered nearly indefinitely via solar power and strong batteries
-* Log locally as well as in real time to the Internet
-* Log data consistently between sensors (i.e. to have comparable data between shaded/unshaded trees)
-* Log data with a high enough resolution to be useful
-* Be modular so that it is easy to expand the sensor network for this and future projects
+I hope to ultimately use a [Feather Fona](https://learn.adafruit.com/adafruit-feather-32u4-fona?view=all) so that each sensor can upload data to the Internet. Unfortunately, their 3G version isn't ready for mainstream use and 2G is quickly being phased out of cellular networks. Here in Singapore, 2G cards are no longer available and the network itself will be turned off on April 1st. So my best option right now to test most things is the [Adafruit Feather Huzza](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266?view=all). 
 
-To have a sensor connected to the Internet is one of the larger hurdles of this project. I am currently exploring an Arduino-compatible board from Adafruit that has a built-in cell phone module that will allow me to connect to the Internet over the aging 2G network. This 2G limitation is significant, as I can't find any 2G SIM cards in Singapore (Singapore is turning off all 2G service on April 1st). Therefore I am currently working with [a board based on the ESP8266 chip](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266?view=all) that allows me to connect the sensor to my home WiFi for testing.
+Using this board allows me to attach some sensors and connect to the Internet. I currently have the prototype connected and uploading three data sets to [Adafruit's IO page](https://io.adafruit.com/mcwresearch/feeds/test-coffee-tree-monitor.lux), which graphs the data (you'll need to create a free Adafruit IO account to view the data)
 
+The prototype also logs all data to a local, micro SD card. Currently the sensor reads and records data every sixty seconds, both locally and to the Internet. But to save power, I imagine I'll eventually change the Internet logging to every hour during daylight and less frequently at night (when the sensor is running solely on limited battery power). 
+
+## Parts List ##
+
+These are the current parts I have installed:
+
+* [Feather Huzzah](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266?view=all)
+* [Feather Adalogger FeatherWing](https://learn.adafruit.com/adafruit-adalogger-featherwing?view=all)
+* [FeatherWing Proto](https://www.adafruit.com/products/2884)
+* [TSL2561 Lux Sensor](https://learn.adafruit.com/tsl2561?view=all)
+* [BMP180 Pressure/Temperature Sensor](https://www.adafruit.com/product/1603)
+* All contained in a rugged [Pelican 1010 case](https://www.amazon.com/Pelican-1010-Micro-Black-Clear/dp/B001CCZF6E/) 

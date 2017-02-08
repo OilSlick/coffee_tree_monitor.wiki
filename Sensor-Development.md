@@ -19,4 +19,5 @@ These are the current parts I have installed:
 * [FeatherWing Proto](https://www.adafruit.com/products/2884)
 * [TSL2561 Lux Sensor](https://learn.adafruit.com/tsl2561?view=all)
 * [BMP180 Pressure/Temperature Sensor](https://www.adafruit.com/product/1603)
-* All contained in a rugged [Pelican 1010 case](https://www.amazon.com/Pelican-1010-Micro-Black-Clear/dp/B001CCZF6E/) 
+* [NCR18650B Li-ion battery](https://www.amazon.com/Panasonic-NCR18650B-3400mAh-Rechargeable-Battery-Green/dp/B00DHXY72O)
+* All contained in a rugged [Pelican 1010 case](https://www.amazon.com/Pelican-1010-Micro-Black-Clear/dp/B001CCZF6E) 

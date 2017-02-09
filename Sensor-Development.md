@@ -1,4 +1,8 @@
-To have a sensor connected to the Internet is one of the larger hurdles of this project. I am currently exploring an Arduino-compatible board from Adafruit that has a built-in cell phone module that will allow me to connect to the Internet over the aging 2G network. This 2G limitation is significant, as I can't find any 2G SIM cards in Singapore (Singapore is turning off all 2G service on April 1st). 
+Here I am documenting the why's and wherefore's of how the unit develops over time. If you want to get straight to the nitty-gritty of the latest unit, see the section in the sidebar on the right titled "Sensor Documentation." 
+
+---
+
+To have a sensor connected to the Internet is one of the larger hurdles of this project. I am currently considering an Arduino-compatible board from Adafruit that has a built-in cell phone module that will allow me to connect to the Internet over the aging 2G network. This 2G limitation is significant, as I can't find any 2G SIM cards in Singapore (Singapore is turning off all 2G service on April 1st). 
 
 ## Current Prototype ##
 
@@ -23,3 +27,21 @@ These are the current parts I have installed:
 * [BMP180 Pressure/Temperature Sensor](https://www.adafruit.com/product/1603)
 * [NCR18650B Li-ion battery](https://www.amazon.com/Panasonic-NCR18650B-3400mAh-Rechargeable-Battery-Green/dp/B00DHXY72O)
 * All contained in a rugged [Pelican 1010 case](https://www.amazon.com/Pelican-1010-Micro-Black-Clear/dp/B001CCZF6E) 
+
+## TSL2561 Light Sensor ##
+
+This was a case of "I didn't know what I didin't know." I knew very little about Lux. I assumed a sensor that detects light can measure *all* light. Then I started experimenting with the chip and have learned a bit...
+
+This chip was designed for use in LCD displays, lighted keyboards, etc, to measure the ambient light in order to adjust the display brightness accordingly. It can measure infrared and broad-spectrum light (light visible to the human eye). 
+
+I have found that this sensor is not appropriate for what I need. The dynamic range of light detection for this unit is from 1 to 17,000 Lux and in full sun it is possible to reach 130,000+ lux. It works great indoors but regularly becomes saturated when placed in direct sunlight. 
+
+I am currently looking for replacement options. 
+
+## BMP180 Pressure/Temperature Sensor ##
+
+After purchasing this chip and playing around with it, I wonder if it will be useful in this application. The chip measures the barometric pressure and air temperature. Currently I am using it to measure the temperature inside the unit. 
+
+A couple of things that factor into my decision: 1) the BMP180 has been discontinued (end of life) by Bosch and most chip companies like Adafruit, Grove, etc are running out of the breakout boards. 2) After soldering the the breakout board to the Feather ProtoWing, the sensor failed to initialize. It would correctly report its I2C address in a scan, but would not initialize. The fix for me was to load [Sparkfun's BMP180 library](https://learn.sparkfun.com/tutorials/bmp180-barometric-pressure-sensor-hookup-) temporarily, which was able to initialize the sensor. While researching the problem, I found a [Github issue](https://github.com/esp8266/Arduino/issues/2261) in which someone suspects the problem lies in the components used for the breakout board.
+
+Having this issue while the unit is deployed to the field would prove difficult to manage. 

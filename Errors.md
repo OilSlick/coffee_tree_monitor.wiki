@@ -1,6 +1,6 @@
 ## Error Logging To File ##
 
-There is minimal error logging configured in the sensor already. One of the files saved to the SD card is `error.txt`. The following errors will be recorded to that file:
+There is minimal error logging configured in the sensor already but I plan to expand error logging and handling. One of the files saved to the SD card is `error.txt`. The following errors will be recorded to that file:
 
 * "Adafruit IO connection failed" after 60 failed attempts to connect
 * "BMP180 Sensor Error: Failure to initialize" if BMP180 failed to initialize

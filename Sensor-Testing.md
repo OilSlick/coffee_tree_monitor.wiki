@@ -35,3 +35,7 @@ In addition to testing data logging and recording, I am also running a battery t
 * With full exposure to the sun, the unit heats up significantly (51°C). Will need to test with differnt enclosure.
 
 ![max lux reached](https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/lux-max.png)
+
+**February 10, 2017**
+
+Battery test ended prematurely after 46 hours. Battery voltage at the end of the test was 3.46v. The current sketch can last at least two days without needing a charge. I'm happy with these results. 

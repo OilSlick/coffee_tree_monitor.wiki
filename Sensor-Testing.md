@@ -38,4 +38,4 @@ In addition to testing data logging and recording, I am also running a battery t
 
 **February 10, 2017**
 
-Battery test ended prematurely after 46 hours. Battery voltage at the end of the test was 3.46v. The current sketch can last at least two days without needing a charge. I'm happy with these results. 
+Battery test ended prematurely after 46 hours. Battery voltage at the end of the test was 3.46v. The current sketch can last at least two days without 

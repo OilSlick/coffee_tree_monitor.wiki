@@ -7,6 +7,7 @@
 
 **Sensor Documentation**
 
+* [Gallery](https://github.com/OilSlick/coffee_tree_monitor/wiki/Gallery)
 * [Log Files](https://github.com/OilSlick/coffee_tree_monitor/wiki/Log-Files)
 * [Errors](https://github.com/OilSlick/coffee_tree_monitor/wiki/Errors)
 

@@ -1,4 +1,4 @@
-## Error Logging To File ##
+## Logging Errors To A File ##
 
 There is minimal error logging configured in the sensor already but I plan to expand error logging and handling. One of the files saved to the SD card is `error.txt`. The following errors will be recorded to that file:
 
@@ -14,7 +14,7 @@ Wire.beginTransmission(KNOWN-SENSOR-ADDRESS);
 I2Cerror = Wire.endTransmission();
 ```
 
-### Error Logging To Serial ###
+### Logging Errors To Serial Console ###
 
 When the Feather is connected serially to a laptop, the following errors can be sent to the console:
 
@@ -26,9 +26,9 @@ When the Feather is connected serially to a laptop, the following errors can be 
 * "Error opening error log file" if the error log file fails to open (it will create the file gracefully if it doesn't exist, so this error may indicate data corruption, a full SD card, etc)
 * "Could not connect to WiFi" if the connection to WiFi fails
 
-### Error Logging To Adafruit IO ###
+### Logging Errors To Adafruit IO ###
 
-Some errors are also written to Adafruit IO (and there is an [IFTTT Applet Available](https://ifttt.com/adafruit)):
+Some errors are also written to Adafruit IO. This becomes very handy as there is an [IFTTT applet available](https://ifttt.com/adafruit)).
 
 * "BMP180 is not responding"
 * "TSL2561 is not responding"

@@ -5,6 +5,7 @@ There is minimal error logging configured in the sensor already but I plan to ex
 * "WiFi connection failed" after 60 failed attempts to connect (~30 seconds)
 * "Adafruit IO connection failed" after 60 failed attempts to connect (~30 seconds)
 * "BMP180 Sensor Error: Failure to initialize" if BMP180 failed to initialize
+* "TSL2561 is not responding at address: XX (0xXX)" Displays the I2C address attempted
 * "TSL2561 Sensor Error: lux above sensor max threshold" if TSL2561 sensor exceeds its max threshold
 
 **Note:** I've found that the current code doesn't consistently detect a failure to initialize the TSL2561, even if the sensor is not physically connected to the circuit. Therefore I check the sensor's I2C address using the following code. Depending on the error returned, I can predictably determine up/down status of the sensor.
@@ -39,6 +40,7 @@ To prevent a permanent hang, the following error conditions are aknowledged (log
 
 * If the BMP180 fails, it will not be polled in the future
 * If the TSL2561 fails, it will not be polled in the future (see note above)
+* If WiFi connection fails, no connection attempt will be made to Adafruit IO
 * If the initial connection to Adafruit IO fails, attempts won't be made to write data online
 
 The following conditions aren't necessarily errors but are deviations that should be documented:

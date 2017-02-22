@@ -38,4 +38,10 @@ In addition to testing data logging and recording, I am also running a battery t
 
 **February 10, 2017**
 
-Battery test ended prematurely after 46 hours. Battery voltage at the end of the test was 3.46v. The current sketch can last at least two days without 
+Battery test ended prematurely after 46 hours. Battery voltage at the end of the test was 3.46v. The current sketch can last at least two days without recharging the battery.
+
+**February 19, 2017**
+
+I tested the battery again in Galway, Ireland—this time leaving it outside overnight, where the temperature could drop into single digits; around 7-8°C. 
+
+These tests showed that the Li-ion battery loses a lot of capacity in the cold weather. None of my overnight tests lasted the full night, even on a full charge. 

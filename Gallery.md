@@ -1,3 +1,9 @@
+Solar power and LCLV implementation
+
+<a href="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/lclv.jpg"><img src="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/lclv.jpg" width="300"></a> <a href="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/oled.jpg"><img src="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/oled.jpg" width="300"></a>
+
+<a href="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/solar-powered.jpg"><img src="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/solar-powered.jpg" width="300"></a>
+
 <a href="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/sensor-batt2.jpg"><img src="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/sensor-batt2.jpg" width="300"></a> <a href="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/sensor-batt.jpg"><img src="https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/sensor-batt.jpg" width="300"></a>
 
 Standalone prototype and battery

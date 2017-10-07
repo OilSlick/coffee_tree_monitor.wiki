@@ -26,7 +26,10 @@ These are the current parts I have installed:
 * [TSL2561 Lux Sensor](https://learn.adafruit.com/tsl2561?view=all)
 * [BMP180 Pressure/Temperature Sensor](https://www.adafruit.com/product/1603)
 * [NCR18650B Li-ion battery](https://www.amazon.com/Panasonic-NCR18650B-3400mAh-Rechargeable-Battery-Green/dp/B00DHXY72O)
-* All contained in a rugged [Pelican 1010 case](https://www.amazon.com/Pelican-1010-Micro-Black-Clear/dp/B001CCZF6E) 
+* [Liquid Crystal Light Valve](https://www.adafruit.com/product/3330)
+* [Lithium Ion/Polymer charger](https://www.adafruit.com/product/390)
+* [Medium 6V 2W Solar panel](https://www.adafruit.com/product/200)
+* [Monochrome 128x32 I2C OLED](https://www.adafruit.com/product/931) (prototyping/testing only)
 
 ## TSL2561 Light Sensor ##
 
@@ -36,7 +39,9 @@ This chip was designed for use in LCD displays, lighted keyboards, etc, to measu
 
 I have found that this sensor is not appropriate for what I need. The dynamic range of light detection for this unit is from 1 to 17,000 Lux and in full sun it is possible to reach 130,000+ lux. It works great indoors but regularly becomes saturated when placed in direct sunlight. 
 
-I am currently looking for replacement options. 
+I am currently looking for replacement options.
+
+*Update October 7, 2017*: I am testing a liquid crystal light valve to restrict the amount of light that reaches the TSL2561 sensor in a controlled manner. The hope is that I can restrict the amount of light by a defined value, take a reading, then calculate an estimate of the actual amount of light. 
 
 ## BMP180 Pressure/Temperature Sensor ##
 

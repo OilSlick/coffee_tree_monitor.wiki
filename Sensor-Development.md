@@ -10,7 +10,7 @@ In order to get started with *something* I chose Adafruit's Feather series board
 
 I hope to ultimately use a [Feather Fona](https://learn.adafruit.com/adafruit-feather-32u4-fona?view=all) so that each sensor can upload data to the Internet independently. Unfortunately, Adafruit's 3G version isn't ready for mainstream use and 2G is quickly being phased out of cellular networks. Here in Singapore, 2G cards are no longer available and the network itself will be turned off on April 1st. So my best option right now to test most things is the [Adafruit Feather Huzza](https://learn.adafruit.com/adafruit-feather-huzzah-esp8266?view=all), which utilizes an ESP8266 chip as the main processor and for WiFi access. It's a great platform to use but one problem is the difference in the size of available flash. With the Huzzah, I have 4MB of space available for code and libraries and with the Fona I only have 32KB. Quite a difference!
 
-However, using the Huzzah allows me to attach some sensors and connect the unit to the Internet to test with online data logging. I currently have the prototype connected and uploading three data sets to [Adafruit's IO page](https://io.adafruit.com/mcwresearch/feeds/test-coffee-tree-monitor.lux), which graphs the data (you'll need to create a free Adafruit IO account to view the data).
+However, using the Huzzah allows me to attach some sensors and connect the unit to the Internet to test with online data logging. I currently have the prototype connected and uploading three data sets to [Adafruit's IO page](https://io.adafruit.com/mcwresearch/feeds/test-coffee-tree-monitor.lux), which graphs the data.
 
 ![Lux Graph at Adafruit IO ](https://github.com/OilSlick/coffee_tree_monitor/blob/master/images/IO_-_Feed__Lux.png)
 
